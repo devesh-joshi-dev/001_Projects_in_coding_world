@@ -1,0 +1,43 @@
+{
+ "models": [
+  {
+   "model": "Logistic Regression",
+   "accuracy": 0.7873,
+   "top-3 accuracy": 0.9679,
+   "macro F1": 0.7607,
+   "std error": 0.0119
+  },
+  {
+   "model": "kNN",
+   "accuracy": 0.762,
+   "top-3 accuracy": 0.9646,
+   "macro F1": 0.7415,
+   "std error": 0.0124
+  },
+  {
+   "model": "Decision Tree",
+   "accuracy": 0.6878,
+   "top-3 accuracy": 0.7198,
+   "macro F1": 0.6684,
+   "std error": 0.0135
+  },
+  {
+   "model": "Random Forest",
+   "accuracy": 0.7612,
+   "top-3 accuracy": 0.9679,
+   "macro F1": 0.7435,
+   "std error": 0.0124
+  }
+ ],
+ "baseline_random": 0.0286,
+ "baseline_majority": 0.0371,
+ "tree_train_accuracy": 0.9784,
+ "chosen": {
+  "l2": 0.0001,
+  "k": 25,
+  "tree_depth": 100,
+  "forest_trees": 50
+ },
+ "train_rows": 4726,
+ "test_rows": 1185
+}

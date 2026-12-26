@@ -1,0 +1,41 @@
+{
+ "accuracy": 0.7873,
+ "top3": 0.9679,
+ "macro_f1": 0.7607,
+ "by_system": {
+  "Suspension": 0.709,
+  "Engine": 0.744,
+  "Steering": 0.759,
+  "Transmission": 0.774,
+  "Electrical": 0.834,
+  "Brakes": 0.841,
+  "AC/HVAC": 1.0,
+  "Fuel System": 1.0
+ },
+ "calibration": [
+  {
+   "top probability": "0.0 to 0.4",
+   "rows": 345,
+   "average top probability": 0.283,
+   "share really correct": 0.533
+  },
+  {
+   "top probability": "0.4 to 0.6",
+   "rows": 300,
+   "average top probability": 0.5,
+   "share really correct": 0.763
+  },
+  {
+   "top probability": "0.6 to 0.8",
+   "rows": 261,
+   "average top probability": 0.705,
+   "share really correct": 0.935
+  },
+  {
+   "top probability": "0.8 to 1.0",
+   "rows": 279,
+   "average top probability": 0.896,
+   "share really correct": 0.989
+  }
+ ]
+}

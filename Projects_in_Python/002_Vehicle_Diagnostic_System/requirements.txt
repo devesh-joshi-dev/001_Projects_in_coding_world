@@ -1,0 +1,15 @@
+# Needed to run the project and the dashboard
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.52
+
+# Only needed to run the tests (they compare our manual code with libraries)
+pytest>=8.0
+scikit-learn>=1.5
+mlxtend>=0.23
+
+# Only needed to re-run the notebooks
+nbclient>=0.10
+ipykernel>=6.29
+nbformat>=5.10

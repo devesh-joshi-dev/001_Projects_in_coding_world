@@ -1,0 +1,233 @@
+if_symptoms,then_diagnosis,count,support,confidence,lift
+Grinding noise while braking,Worn brake pads,51,0.008627981728979868,0.3805970149253731,10.66212774987621
+Squealing noise while braking,Worn brake pads,53,0.008966333953645746,0.4344262295081967,12.17011110247844
+AC compressor clutch not engaging,Low refrigerant or faulty compressor,77,0.013026560649636271,1.0,30.46907216494845
+AC cools only intermittently,Low refrigerant or faulty compressor,75,0.012688208424970393,1.0,30.46907216494845
+AC not cooling properly,Low refrigerant or faulty compressor,63,0.01065809507697513,1.0,30.46907216494845
+Coolant level drops frequently,Coolant leak or faulty thermostat,47,0.007951277279648113,0.7833333333333333,34.81416040100251
+Sweet smell near engine bay,Coolant leak or faulty thermostat,39,0.006597868380984605,0.78,34.666015037593986
+Gears grind when shifting,Air in clutch hydraulic line,34,0.005751987819319912,0.22972972972972974,7.072564752252253
+Belt visibly loose or cracked,Faulty alternator or loose belt,68,0.011503975638639825,0.7391304347826086,20.90430622009569
+No response when turning key,Faulty alternator or loose belt,48,0.008120453391981051,0.24870466321243523,7.033939063390932
+Clutch feels spongy,Worn clutch plate or faulty transmission sensor,30,0.005075283369988158,0.20134228187919462,8.948377655548267
+RPM rises without matching speed increase,Worn clutch plate or faulty transmission sensor,41,0.006936220605650482,0.5694444444444444,25.30816624895572
+Steering slightly off-center,Wheel misalignment or uneven tire pressure,78,0.01319573676196921,0.6964285714285714,23.795313790255985
+Tyres wearing unevenly,Wheel misalignment or uneven tire pressure,42,0.007105396717983421,0.2485207100591716,8.491363683004412
+Nose dives during braking,Worn shock absorbers or bushings,57,0.0096430384029775,0.75,22.277638190954775
+Vibration at high speed,Worn shock absorbers or bushings,47,0.007951277279648113,0.3032258064516129,9.006873075052683
+Vibration at high speed,Worn-out shock absorbers/struts,33,0.005582811706986973,0.2129032258064516,6.8395161290322575
+Car won't start,Faulty alternator or loose belt,67,0.011334799526306885,0.2863247863247863,8.097922545290967
+Reduced engine power,Oxygen sensor or emission system fault,40,0.006767044493317544,0.1342281879194631,3.5739766612249837
+Car pulls to one side while driving,Low power steering fluid or worn steering rack,61,0.010319742852309254,0.31443298969072164,9.293067010309278
+Steering fluid level low,Low power steering fluid or worn steering rack,49,0.008289629504313991,0.6901408450704225,20.397112676056338
+Transmission slipping between gears,Air in clutch hydraulic line,39,0.006597868380984605,0.2826086956521739,8.700520833333334
+Tyres wearing more on one edge,Wheel misalignment or uneven tire pressure,88,0.014887497885298596,0.7213114754098361,24.645503648251683
+Grinding metal-on-metal noise,Worn-out brake pads/rotor damage,38,0.006428692268651667,0.6785714285714286,30.85412087912088
+Grinding noise while braking,Worn-out brake pads/rotor damage,35,0.0059211639316528505,0.26119402985074625,11.876291618828931
+Rough idling,Faulty spark plugs or ignition coil,42,0.007105396717983421,0.1794871794871795,4.957704289479991
+Car pulls to one side while braking,Uneven brake pad wear or stuck caliper,105,0.017763491794958553,0.5023923444976076,15.30742859961525
+Uneven pad thickness on inspection,Uneven brake pad wear or stuck caliper,57,0.0096430384029775,0.7125,21.709213917525773
+Hissing sound near compressor,Low refrigerant or faulty compressor,80,0.013534088986635088,1.0,30.46907216494845
+Unusual noise from AC compressor,Low refrigerant or faulty compressor,66,0.011165623413973947,1.0,30.46907216494845
+Failed emission test,Oxygen sensor or emission system fault,55,0.009304686178311622,0.7333333333333333,19.525825825825827
+Clutch pedal feels spongy,Air in clutch hydraulic line,87,0.014718321772965658,0.7699115044247787,23.702848451327434
+Difficulty shifting gears,Air in clutch hydraulic line,33,0.005582811706986973,0.2323943661971831,7.154599471830987
+Dim headlights,Weak battery or corroded wiring/ground,71,0.012011503975638639,0.7717391304347826,20.829908675799086
+Electrical accessories work intermittently,Weak battery or corroded wiring/ground,66,0.011165623413973947,0.7857142857142857,21.207110241356816
+No response when turning key,Weak battery or corroded wiring/ground,54,0.009135510065978684,0.27979274611398963,7.551848960181702
+Clutch slips under load/acceleration,Worn clutch plate or faulty transmission sensor,41,0.006936220605650482,0.6212121212121212,27.608908635224427
+Steering feels loose or heavy,Wheel misalignment or incorrect tire pressure,34,0.005751987819319912,0.21935483870967742,7.494834980421406
+Uneven tyre tread wear,Wheel misalignment or incorrect tire pressure,73,0.012349856200304517,0.6759259259259259,23.09478698351531
+Rough idling,Oxygen sensor or emission system fault,42,0.007105396717983421,0.1794871794871795,4.779048279048279
+Engine hesitates on acceleration,Faulty spark plugs or ignition coil,31,0.005244459482321096,0.14832535885167464,4.096968206412377
+Occasional engine jerk while driving,Faulty spark plugs or ignition coil,64,0.01082727118930807,0.6736842105263158,18.60816527299557
+Poor acceleration response,Faulty spark plugs or ignition coil,74,0.012519032312637455,0.7184466019417476,19.844569458306868
+Engine misfires intermittently,Rich fuel mixture or clogged air filter,40,0.006767044493317544,0.15503875968992248,4.98062015503876
+Sooty/black exhaust smoke,Rich fuel mixture or clogged air filter,62,0.010488918964642192,0.6966292134831461,22.379213483146067
+Car pulls to one side while braking,Worn brake pads,60,0.010150566739976316,0.28708133971291866,8.042359237170912
+High-pitched squeal while braking,Worn brake pads,94,0.015902554559296227,0.7704918032786885,21.584725351565535
+Pad thickness below 3mm,Worn brake pads,106,0.01793266790729149,0.8346456692913385,23.381945740194798
+Clunking sound over speed bumps,Worn-out shock absorbers/struts,88,0.014887497885298596,0.7272727272727273,23.363636363636363
+Burning smell from one wheel,Uneven brake pad wear or stuck caliper,59,0.009981390627643376,0.7283950617283951,22.19352170039455
+Other electrical accessories unaffected,Faulty wiper motor or blown fuse,110,0.018609372356623244,1.0,31.44148936170213
+Wiper motor makes humming noise but blades don't move,Faulty wiper motor or blown fuse,123,0.020808661816951447,1.0,31.44148936170213
+Wipers moving slowly,Faulty wiper motor or blown fuse,62,0.010488918964642192,1.0,31.44148936170213
+Engine hesitates on acceleration,Clogged air filter or faulty oxygen sensor,37,0.006259516156318728,0.17703349282296652,5.030985461906515
+Steering wheel vibrates,Low power steering fluid or worn steering rack,53,0.008966333953645746,0.28804347826086957,8.513125
+Clutch engagement point inconsistent,Air in clutch hydraulic line,92,0.01556420233463035,0.6666666666666666,20.524305555555557
+Car pulls slightly to one side,Wheel misalignment or incorrect tire pressure,73,0.012349856200304517,0.7087378640776699,24.215893147763627
+Car pulls to one side while driving,Wheel misalignment or incorrect tire pressure,43,0.007274572830316359,0.22164948453608246,7.573237590131696
+Car won't start,Weak battery or faulty starter motor,40,0.006767044493317544,0.17094017094017094,6.827211827211827
+Repeated clicking sound,Weak battery or faulty starter motor,44,0.007443748942649298,0.676923076923077,27.035758835758838
+Wipers stuck mid-stroke,Faulty wiper motor or blown fuse,61,0.010319742852309254,1.0,31.44148936170213
+Reduced engine power,Dirty throttle body or vacuum leak,38,0.006428692268651667,0.12751677852348994,3.885317927073964
+Humming noise that increases with speed,Worn wheel bearing or unbalanced tire,79,0.01336491287430215,0.7596153846153846,24.80710794730132
+Humming noise while driving,Worn wheel bearing or unbalanced tire,31,0.005244459482321096,0.23484848484848486,7.669554662648586
+Brake pedal feels soft,Uneven brake pad wear or stuck caliper,38,0.006428692268651667,0.2923076923076923,8.906344171292625
+Clutch feels spongy,Air in clutch hydraulic line,49,0.008289629504313991,0.3288590604026846,10.1244057606264
+Engine feels sluggish,Clogged air filter or faulty oxygen sensor,55,0.009304686178311622,0.7142857142857143,20.298763736263737
+Engine stalls when stopping,Faulty idle air control valve,76,0.012857384537303333,0.7238095238095238,21.18038661008958
+Clunking noise over bumps,Worn shock absorbers or bushings,38,0.006428692268651667,0.2814814814814815,8.360990135864508
+Tyres wearing unevenly,Wheel misalignment or incorrect tire pressure,43,0.007274572830316359,0.25443786982248523,8.693539008790232
+Car drifts to one side,Wheel imbalance or misalignment,82,0.013872441211300964,0.7387387387387387,27.991568491568493
+Car pulls to one side while driving,Wheel imbalance or misalignment,42,0.007105396717983421,0.21649484536082475,8.203211736716892
+Steering wheel vibrates at highway speed,Wheel imbalance or misalignment,59,0.009981390627643376,0.5841584158415841,22.134361513074385
+Brake pedal feels soft,Worn brake pads,53,0.008966333953645746,0.4076923076923077,11.421181188479768
+Delayed gear engagement,Low or degraded transmission fluid,56,0.009473862290644562,0.7368421052631579,19.797607655502393
+Gears grind when shifting,Low or degraded transmission fluid,47,0.007951277279648113,0.31756756756756754,8.532463144963145
+Burning smell while driving,Low or degraded transmission fluid,50,0.00845880561664693,0.33112582781456956,8.896748946417821
+Brake pedal feels soft,Worn-out brake pads/rotor damage,39,0.006597868380984605,0.3,13.64076923076923
+Vibration through brake pedal,Worn-out brake pads/rotor damage,46,0.007782101167315175,0.7301587301587301,33.1997557997558
+Reduced fuel economy,Clogged air filter or faulty oxygen sensor,54,0.009135510065978684,0.7397260273972602,21.02173340358272
+Car stalls shortly after starting,Dead battery or alternator failure,42,0.007105396717983421,0.6086956521739131,27.25757575757576
+Engine cranks slowly,Dead battery or alternator failure,36,0.0060903400439857895,0.18274111675126903,8.183202584217813
+Engine hesitates on acceleration,Oxygen sensor or emission system fault,50,0.00845880561664693,0.23923444976076555,6.369886633044528
+Fuel smell near vehicle,Fuel line leak or loose fuel cap,78,0.01319573676196921,1.0,28.282296650717704
+Fuel smell stronger after refuelling,Fuel line leak or loose fuel cap,133,0.02250042294028083,1.0,28.282296650717704
+Visible fuel stain under car,Fuel line leak or loose fuel cap,134,0.02266959905261377,1.0,28.282296650717704
+Noticeably poor mileage,Rich fuel mixture or clogged air filter,51,0.008627981728979868,0.6455696202531646,20.73892405063291
+Reduced engine power,Rich fuel mixture or clogged air filter,42,0.007105396717983421,0.14093959731543623,4.527684563758389
+Clicking noise while turning,Worn wheel bearing or unbalanced tire,40,0.006767044493317544,0.22099447513812154,7.2171179145935715
+Noise changes on turns,Worn wheel bearing or unbalanced tire,84,0.014210793435966842,0.7567567567567568,24.71375242645961
+Clutch feels spongy,Low clutch fluid or worn clutch cable,35,0.0059211639316528505,0.2348993288590604,7.587376682436645
+Burning smell after driving,Oil leak onto hot engine parts or slipping belt,38,0.006428692268651667,0.7169811320754716,33.63551961665169
+Steering wheel vibrates,Wheel misalignment or incorrect tire pressure,53,0.008966333953645746,0.28804347826086957,9.841763005780347
+Car pulls to one side while braking,Worn-out brake pads/rotor damage,44,0.007443748942649298,0.21052631578947367,9.57246963562753
+Longer stopping distance,Worn-out brake pads/rotor damage,37,0.006259516156318728,0.6727272727272727,30.588391608391607
+Clutch feels spongy,Low or degraded transmission fluid,35,0.0059211639316528505,0.2348993288590604,6.311317876754119
+Jerky shifting in automatic mode,Low or degraded transmission fluid,59,0.009981390627643376,0.7564102564102564,20.323368298368298
+Excessive bouncing after bumps,Worn shock absorbers or bushings,48,0.008120453391981051,0.7058823529411765,20.967188885604497
+Excessive body roll while cornering,Worn wheel bearing or unbalanced tire,32,0.005413635594654035,0.2962962962962963,9.676284018825456
+Engine runs hotter than usual in traffic,Worn engine mounts,39,0.006597868380984605,0.3046875,8.535582049763034
+Excessive engine vibration at idle,Worn engine mounts,59,0.009981390627643376,0.855072463768116,23.954186413902054
+Vibration felt through steering wheel,Worn engine mounts,73,0.012349856200304517,0.8690476190476191,24.345689460618374
+Warm air from AC vents,Low refrigerant or faulty compressor,65,0.010996447301641009,1.0,30.46907216494845
+Car won't start,Weak battery or corroded wiring/ground,59,0.009981390627643376,0.25213675213675213,6.805389688951332
+Corrosion visible on battery terminals,Weak battery or corroded wiring/ground,62,0.010488918964642192,0.7560975609756098,20.407729145784607
+Clunking on gear shift,Worn engine mounts,66,0.011165623413973947,0.9565217391304348,26.79620853080569
+Engine temperature gauge rises,Worn engine mounts,48,0.008120453391981051,0.35555555555555557,9.96061084781464
+Strong fuel smell from exhaust,Rich fuel mixture or clogged air filter,58,0.009812214515310438,0.7341772151898734,23.585443037974684
+Burning smell near gearbox,Low or degraded transmission fluid,77,0.013026560649636271,0.7938144329896907,21.328350515463917
+Excessive body roll while cornering,Worn shock absorbers or bushings,32,0.005413635594654035,0.2962962962962963,8.80104224827843
+Loud knocking sound from engine,Worn engine mounts,38,0.006428692268651667,0.34234234234234234,9.59045301225396
+Tyres wearing unevenly,Wheel imbalance or misalignment,44,0.007443748942649298,0.2603550295857988,9.865119101805492
+Check engine light blinking,Oxygen sensor or emission system fault,71,0.012011503975638639,0.797752808988764,21.241066909606236
+Reduced fuel efficiency,Fuel line leak or loose fuel cap,73,0.012349856200304517,1.0,28.282296650717704
+Engine cranks slowly,Weak battery or corroded wiring/ground,44,0.007443748942649298,0.2233502538071066,6.028417124446608
+Engine stalls at idle,Dirty throttle body or vacuum leak,57,0.0096430384029775,0.6551724137931034,19.962495556345537
+Battery light flickers,Faulty alternator or loose belt,63,0.01065809507697513,0.7325581395348837,20.718426616223432
+Black smoke from exhaust occasionally,Clogged air filter or faulty oxygen sensor,61,0.010319742852309254,0.7261904761904762,20.637076465201467
+Reduced engine power,Clogged air filter or faulty oxygen sensor,50,0.00845880561664693,0.16778523489932887,4.768165978316985
+Check engine light on,Dirty throttle body or vacuum leak,48,0.008120453391981051,0.1839080459770115,5.60350752458822
+Hissing sound near engine bay,Dirty throttle body or vacuum leak,51,0.008627981728979868,0.6375,19.424033505154636
+White smoke from exhaust,Worn engine mounts,42,0.007105396717983421,0.3230769230769231,9.050747356908495
+Tyres wearing unevenly,Low power steering fluid or worn steering rack,40,0.006767044493317544,0.23668639053254437,6.995266272189348
+Whining noise while turning,Low power steering fluid or worn steering rack,72,0.012180680087971579,0.7912087912087912,23.384175824175824
+Engine cranks slowly,Weak battery or faulty starter motor,42,0.007105396717983421,0.2131979695431472,8.514954040334752
+Engine cranks then stops,Weak battery or faulty starter motor,40,0.006767044493317544,0.6349206349206349,25.358215358215357
+Humming noise while driving,Worn-out shock absorbers/struts,39,0.006597868380984605,0.29545454545454547,9.491477272727273
+Vehicle sways excessively,Worn-out shock absorbers/struts,87,0.014718321772965658,0.7699115044247787,24.733407079646017
+Engine vibrates at idle,Faulty spark plugs or ignition coil,60,0.010150566739976316,0.7142857142857143,19.729639519359147
+Steering feels loose or heavy,Low power steering fluid or worn steering rack,46,0.007782101167315175,0.2967741935483871,8.77116129032258
+Steering heavy at low speed,Low power steering fluid or worn steering rack,54,0.009135510065978684,0.6835443037974683,20.202151898734176
+Engine misfires intermittently,Dirty throttle body or vacuum leak,41,0.006936220605650482,0.15891472868217055,4.841984336290258
+Idle speed fluctuates,Dirty throttle body or vacuum leak,61,0.010319742852309254,0.7349397590361446,22.392932554962115
+Car won't start,Dead battery or alternator failure,36,0.0060903400439857895,0.15384615384615385,6.88927738927739
+Wipers not working,Faulty wiper motor or blown fuse,65,0.010996447301641009,1.0,31.44148936170213
+Grinding noise while braking,Uneven brake pad wear or stuck caliper,48,0.008120453391981051,0.3582089552238806,10.914294506847206
+Check engine light with fuel warning,Fuel line leak or loose fuel cap,58,0.009812214515310438,1.0,28.282296650717704
+Engine takes multiple attempts to start,Faulty alternator or loose belt,49,0.008289629504313991,0.23444976076555024,6.630777683661089
+Squealing noise on startup,Faulty alternator or loose belt,67,0.011334799526306885,0.788235294117647,22.29310441880101
+Engine misfires intermittently,Oxygen sensor or emission system fault,41,0.006936220605650482,0.15891472868217055,4.231283609190586
+Idle speed too high or too low,Faulty idle air control valve,49,0.008289629504313991,0.6533333333333333,19.118085808580858
+Reduced engine power,Faulty idle air control valve,46,0.007782101167315175,0.15436241610738255,4.517011097082863
+Engine takes multiple attempts to start,Weak battery or corroded wiring/ground,62,0.010488918964642192,0.2966507177033493,8.00686023901597
+Transmission slipping between gears,Low clutch fluid or worn clutch cable,34,0.005751987819319912,0.2463768115942029,7.958105646630237
+Clicking sound when starting,Weak battery or bad starter solenoid,50,0.00845880561664693,0.684931506849315,32.38904109589041
+Engine cranks slowly,Weak battery or bad starter solenoid,30,0.005075283369988158,0.15228426395939088,7.201218274111676
+Single click then silence,Weak battery or bad starter solenoid,37,0.006259516156318728,0.6166666666666667,29.160933333333336
+Burning smell while driving,Low clutch fluid or worn clutch cable,42,0.007105396717983421,0.2781456953642384,8.984257952448159
+Clutch fluid reservoir low,Low clutch fluid or worn clutch cable,54,0.009135510065978684,0.72,23.25639344262295
+Clutch pedal goes to floor,Low clutch fluid or worn clutch cable,50,0.00845880561664693,0.7692307692307693,24.84657419083649
+Rough idling,Clogged air filter or faulty oxygen sensor,43,0.007274572830316359,0.18376068376068377,5.2221605851413555
+Clunking noise over bumps,Worn-out shock absorbers/struts,45,0.007612925054982236,0.3333333333333333,10.708333333333332
+Check engine light on,Clogged air filter or faulty oxygen sensor,35,0.0059211639316528505,0.13409961685823754,3.810879015620395
+Difficulty shifting gears,Low clutch fluid or worn clutch cable,41,0.006936220605650482,0.2887323943661972,9.32621411529285
+Gear shifting feels heavy,Low clutch fluid or worn clutch cable,53,0.008966333953645746,0.726027397260274,23.451081667789506
+Burning oil smell,Worn engine mounts,44,0.007443748942649298,0.352,9.861004739336492
+Excessive body roll while cornering,Worn-out shock absorbers/struts,30,0.005075283369988158,0.2777777777777778,8.92361111111111
+Engine runs hotter than usual in traffic,Coolant leak or faulty thermostat,31,0.005244459482321096,0.2421875,10.763686560150376
+Clicking noise while turning,Worn CV joint or driveshaft issue,53,0.008966333953645746,0.292817679558011,16.48424098921336
+Vibration during acceleration,Worn CV joint or driveshaft issue,33,0.005582811706986973,0.5238095238095238,29.48798185941043
+Vibration at high speed,Worn wheel bearing or unbalanced tire,50,0.00845880561664693,0.3225806451612903,10.53466405275352
+Gears grind when shifting,Low clutch fluid or worn clutch cable,31,0.005244459482321096,0.20945945945945946,6.765654999261557
+Steering wheel vibrates,Wheel imbalance or misalignment,34,0.005751987819319912,0.18478260869565216,7.001602564102564
+Steering wheel vibrates,Wheel misalignment or uneven tire pressure,44,0.007443748942649298,0.2391304347826087,8.170520231213873
+Oil spots under parked car,Oil leak onto hot engine parts or slipping belt,39,0.006597868380984605,0.75,35.18452380952381
+Squealing belt noise,Oil leak onto hot engine parts or slipping belt,39,0.006597868380984605,0.8125,38.11656746031746
+Engine misfires intermittently,Faulty spark plugs or ignition coil,48,0.008120453391981051,0.18604651162790697,5.13888285155401
+Check engine light on,Faulty spark plugs or ignition coil,47,0.007951277279648113,0.18007662835249041,4.973985748558742
+Engine temperature gauge rises,Oil leak onto hot engine parts or slipping belt,35,0.0059211639316528505,0.25925925925925924,12.162551440329219
+No response when turning key,Weak battery or bad starter solenoid,30,0.005075283369988158,0.15544041450777202,7.350466321243523
+Engine takes multiple attempts to start,Weak battery or bad starter solenoid,33,0.005582811706986973,0.15789473684210525,7.466526315789474
+Rough idling,Rich fuel mixture or clogged air filter,37,0.006259516156318728,0.1581196581196581,5.079594017094017
+Rotten egg smell from exhaust,Oxygen sensor or emission system fault,61,0.010319742852309254,0.8026315789473685,21.370969653864393
+Engine misfires intermittently,Clogged air filter or faulty oxygen sensor,43,0.007274572830316359,0.16666666666666666,4.736378205128205
+Check engine light on,Faulty idle air control valve,44,0.007443748942649298,0.1685823754789272,4.9331208982967265
+RPM needle fluctuates at idle,Faulty idle air control valve,66,0.011165623413973947,0.717391304347826,20.99257425742574
+Headlights dim while driving,Dead battery or alternator failure,34,0.005751987819319912,0.6666666666666666,29.853535353535353
+Grinding noise while starting,Weak battery or faulty starter motor,42,0.007105396717983421,0.7,27.95743243243243
+Engine cranks slowly,Faulty alternator or loose belt,45,0.007612925054982236,0.22842639593908629,6.460423092803536
+Check engine light on,Oxygen sensor or emission system fault,49,0.008289629504313991,0.18773946360153257,4.998774636705671
+Engine misfires intermittently,Faulty idle air control valve,45,0.007612925054982236,0.1744186046511628,5.10390283214368
+Dashboard lights flicker then die,Weak battery or bad starter solenoid,33,0.005582811706986973,0.5892857142857143,27.866142857142858
+Uneven tyre wear,Worn shock absorbers or bushings,71,0.012011503975638639,0.7634408602150538,22.676879018749663
+Clicking noise while turning,Worn shock absorbers or bushings,44,0.007443748942649298,0.2430939226519337,7.220744607012966
+Rough idling,Faulty idle air control valve,38,0.006428692268651667,0.1623931623931624,4.752009816366252
+Transmission slipping between gears,Low or degraded transmission fluid,40,0.006767044493317544,0.2898550724637681,7.787878787878789
+Clicking noise while turning,Worn-out shock absorbers/struts,44,0.007443748942649298,0.2430939226519337,7.809392265193369
+Squealing noise while braking,Uneven brake pad wear or stuck caliper,50,0.00845880561664693,0.4098360655737705,12.48732465776576
+Gears grind when shifting,Worn clutch plate or faulty transmission sensor,36,0.0060903400439857895,0.24324324324324326,10.810607600081285
+Reduced engine power,Faulty spark plugs or ignition coil,46,0.007782101167315175,0.15436241610738255,4.2637207551903655
+Steering feels loose or heavy,Wheel imbalance or misalignment,36,0.0060903400439857895,0.23225806451612904,8.800496277915633
+No response when turning key,Weak battery or faulty starter motor,33,0.005582811706986973,0.17098445595854922,6.828980534939085
+Engine takes multiple attempts to start,Weak battery or faulty starter motor,33,0.005582811706986973,0.15789473684210525,6.306187766714082
+Engine hesitates on acceleration,Dirty throttle body or vacuum leak,35,0.0059211639316528505,0.1674641148325359,5.1024761998717505
+Car pulls to one side while driving,Wheel misalignment or uneven tire pressure,48,0.008120453391981051,0.24742268041237114,8.453846612240033
+Car won't start,Weak battery or bad starter solenoid,32,0.005413635594654035,0.13675213675213677,6.466735042735044
+Clunking noise over bumps,Worn wheel bearing or unbalanced tire,33,0.005582811706986973,0.24444444444444444,7.982934315531001
+Puddle under the car,Coolant leak or faulty thermostat,30,0.005075283369988158,0.6666666666666666,29.629072681704262
+Check engine light on,Rich fuel mixture or clogged air filter,38,0.006428692268651667,0.14559386973180077,4.6772030651340994
+Grease visible near CV boot,Worn CV joint or driveshaft issue,31,0.005244459482321096,0.5961538461538461,33.56062271062271
+Burning smell while driving,Air in clutch hydraulic line,37,0.006259516156318728,0.24503311258278146,7.543701710816777
+Burning smell when climbing,Worn clutch plate or faulty transmission sensor,38,0.006428692268651667,0.6031746031746031,26.807256235827666
+Difficulty shifting gears,Low or degraded transmission fluid,48,0.008120453391981051,0.3380281690140845,9.082202304737516
+Humming noise while driving,Worn shock absorbers or bushings,41,0.006936220605650482,0.3106060606060606,9.226092584132786
+Steering feels loose or heavy,Wheel misalignment or uneven tire pressure,39,0.006597868380984605,0.25161290322580643,8.59701659518926
+Battery warning light stays on,Dead battery or alternator failure,33,0.005582811706986973,0.6346153846153846,28.41826923076923
+Engine takes multiple attempts to start,Dead battery or alternator failure,32,0.005413635594654035,0.15311004784688995,6.856314339567928
+Engine temperature gauge rises,Coolant leak or faulty thermostat,31,0.005244459482321096,0.22962962962962963,10.20556947925369
+Rough idling,Dirty throttle body or vacuum leak,32,0.005413635594654035,0.13675213675213677,4.166710723411755
+Hissing sound near compressor + Unusual noise from AC compressor,Low refrigerant or faulty compressor,33,0.005582811706986973,1.0,30.46907216494845
+High-pitched squeal while braking + Pad thickness below 3mm,Worn brake pads,38,0.006428692268651667,0.95,26.61350710900474
+Other electrical accessories unaffected + Wiper motor makes humming noise but blades don't move,Faulty wiper motor or blown fuse,65,0.010996447301641009,1.0,31.44148936170213
+Other electrical accessories unaffected + Wipers moving slowly,Faulty wiper motor or blown fuse,40,0.006767044493317544,1.0,31.44148936170213
+Wiper motor makes humming noise but blades don't move + Wipers moving slowly,Faulty wiper motor or blown fuse,45,0.007612925054982236,1.0,31.44148936170213
+Clutch engagement point inconsistent + Clutch pedal feels spongy,Air in clutch hydraulic line,37,0.006259516156318728,1.0,30.786458333333336
+Other electrical accessories unaffected + Wipers stuck mid-stroke,Faulty wiper motor or blown fuse,35,0.0059211639316528505,1.0,31.44148936170213
+Fuel smell near vehicle + Fuel smell stronger after refuelling,Fuel line leak or loose fuel cap,51,0.008627981728979868,1.0,28.282296650717704
+Fuel smell near vehicle + Visible fuel stain under car,Fuel line leak or loose fuel cap,52,0.008797157841312806,1.0,28.282296650717704
+Fuel smell stronger after refuelling + Visible fuel stain under car,Fuel line leak or loose fuel cap,72,0.012180680087971579,1.0,28.282296650717704
+AC compressor clutch not engaging + Warm air from AC vents,Low refrigerant or faulty compressor,35,0.0059211639316528505,1.0,30.46907216494845
+Wiper motor makes humming noise but blades don't move + Wipers stuck mid-stroke,Faulty wiper motor or blown fuse,36,0.0060903400439857895,1.0,31.44148936170213
+Fuel smell stronger after refuelling + Reduced fuel efficiency,Fuel line leak or loose fuel cap,50,0.00845880561664693,1.0,28.282296650717704
+Reduced fuel efficiency + Visible fuel stain under car,Fuel line leak or loose fuel cap,48,0.008120453391981051,1.0,28.282296650717704
+AC cools only intermittently + Unusual noise from AC compressor,Low refrigerant or faulty compressor,31,0.005244459482321096,1.0,30.46907216494845
+Check engine light with fuel warning + Visible fuel stain under car,Fuel line leak or loose fuel cap,34,0.005751987819319912,1.0,28.282296650717704
+AC not cooling properly + Hissing sound near compressor,Low refrigerant or faulty compressor,30,0.005075283369988158,1.0,30.46907216494845
+Check engine light with fuel warning + Fuel smell stronger after refuelling,Fuel line leak or loose fuel cap,32,0.005413635594654035,1.0,28.282296650717704
+Wiper motor makes humming noise but blades don't move + Wipers not working,Faulty wiper motor or blown fuse,42,0.007105396717983421,1.0,31.44148936170213
+Other electrical accessories unaffected + Wipers not working,Faulty wiper motor or blown fuse,35,0.0059211639316528505,1.0,31.44148936170213
+Humming noise that increases with speed + Noise changes on turns,Worn wheel bearing or unbalanced tire,33,0.005582811706986973,0.9428571428571428,30.791318074191004
+Clunking sound over speed bumps + Vehicle sways excessively,Worn-out shock absorbers/struts,37,0.006259516156318728,1.0,32.125
+Steering slightly off-center + Tyres wearing more on one edge,Wheel misalignment or uneven tire pressure,31,0.005244459482321096,0.96875,33.09989161849711

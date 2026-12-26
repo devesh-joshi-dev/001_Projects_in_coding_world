@@ -1,0 +1,36 @@
+Diagnosis,System_Category,Likely_Part_Affected,OBD_Code,Severity_Level,Urgency_Status,Suggested_Action,repair_min,repair_median,repair_max
+Air in clutch hydraulic line,Transmission,Clutch Master/Slave Cylinder,No_Code,Medium,Schedule Service Within a Few Days,Bleed the clutch hydraulic system; check for leaks,1.0,1.5,2.0
+Clogged air filter or faulty oxygen sensor,Engine,Air Filter / Oxygen Sensor,P0141,Medium,Schedule Service Within a Few Days,Replace clogged air filter and test oxygen sensor readings,0.5,1.0,1.5
+Coolant leak or faulty thermostat,Engine,Thermostat / Radiator Hose,P0128,High,Drive with Caution - Service Soon,Pressure-test cooling system; replace thermostat or leaking hose,2.0,3.1,4.0
+Coolant leaking into combustion chamber (head gasket),Engine,Head Gasket,P0300,Critical,Do Not Drive - Immediate Attention,Inspect for head gasket failure; replace gasket and re-check engine compression,8.1,11.9,15.9
+Dead battery or alternator failure,Electrical,Alternator,No_Code,High,Drive with Caution - Service Soon,Test alternator output and battery charge; replace faulty unit,1.0,1.6,2.0
+Dirty throttle body or vacuum leak,Engine,Throttle Body,P0171,Medium,Schedule Service Within a Few Days,Clean throttle body and inspect vacuum hoses for leaks,1.0,1.5,2.0
+Engine burning oil (worn piston rings/valve seals),Engine,Piston Rings / Valve Seals,No_Code,Critical,Do Not Drive - Immediate Attention,Perform compression test; recommend engine overhaul if rings/seals worn,16.1,22.9,28.6
+Faulty alternator or loose belt,Electrical,Alternator Belt,No_Code,Medium,Schedule Service Within a Few Days,Inspect and tighten/replace alternator belt; test alternator,0.5,1.0,1.5
+Faulty idle air control valve,Engine,Idle Air Control Valve,P0505,Medium,Schedule Service Within a Few Days,Clean or replace the idle air control valve,1.0,1.4,2.0
+Faulty spark plugs or ignition coil,Engine,Spark Plug / Ignition Coil,P0300,Medium,Schedule Service Within a Few Days,Inspect and replace worn spark plugs or faulty ignition coil,1.0,1.5,2.0
+Faulty wiper motor or blown fuse,Electrical,Wiper Motor / Fuse,No_Code,Low,Routine Maintenance - No Urgency,Check wiper fuse and test wiper motor; replace faulty part,0.5,1.0,1.5
+Fuel line leak or loose fuel cap,Fuel System,Fuel Cap / Fuel Line,P0455,Medium,Schedule Service Within a Few Days,Check fuel cap seal and inspect fuel lines for leaks,1.0,1.5,2.0
+Low clutch fluid or worn clutch cable,Transmission,Clutch Cable / Clutch Fluid,No_Code,Medium,Schedule Service Within a Few Days,Top up clutch fluid and inspect clutch cable for wear,1.0,1.5,2.0
+Low or degraded transmission fluid,Transmission,Transmission Fluid,P0700,Medium,Schedule Service Within a Few Days,Check and replace transmission fluid; inspect for leaks,1.0,2.0,3.0
+Low power steering fluid or worn steering rack,Steering,Steering Rack / Power Steering Pump,No_Code,Medium,Schedule Service Within a Few Days,Check power steering fluid and inspect steering rack for wear,1.0,2.4,4.0
+Low refrigerant or faulty compressor,AC/HVAC,AC Compressor,No_Code,Low,Routine Maintenance - No Urgency,Check refrigerant level and test AC compressor; recharge or repair as needed,1.0,2.4,4.0
+Oil leak onto hot engine parts or slipping belt,Engine,Oil Seal / Drive Belt,No_Code,High,Drive with Caution - Service Soon,Locate oil leak source and replace seal/gasket; inspect drive belt,2.0,3.1,4.0
+Oxygen sensor or emission system fault,Engine,Oxygen Sensor,P0420,Medium,Schedule Service Within a Few Days,Diagnose with OBD scanner and replace faulty oxygen sensor or catalytic converter,1.0,2.0,3.0
+Rich fuel mixture or clogged air filter,Engine,Air Filter,P0172,Medium,Schedule Service Within a Few Days,Replace air filter and check fuel injector calibration,0.5,1.0,1.5
+Uneven brake pad wear or stuck caliper,Brakes,Brake Caliper,No_Code,Medium,Schedule Service Within a Few Days,Inspect and free/replace stuck brake caliper; check pad wear,1.0,2.1,3.0
+Weak battery or bad starter solenoid,Electrical,Starter Motor,No_Code,High,Drive with Caution - Service Soon,Test battery and starter solenoid; replace weak battery or solenoid,1.0,1.8,2.5
+Weak battery or corroded wiring/ground,Electrical,Battery Terminal / Ground Wire,No_Code,Medium,Schedule Service Within a Few Days,Inspect and clean battery terminals and ground connections; test battery,0.5,1.0,1.5
+Weak battery or faulty starter motor,Electrical,Starter Motor,No_Code,High,Drive with Caution - Service Soon,Load-test battery and inspect starter motor; replace as needed,1.5,2.3,3.0
+Wheel imbalance or misalignment,Steering,Wheel Alignment Service,No_Code,Low,Routine Maintenance - No Urgency,Perform wheel alignment and balancing,0.5,1.0,1.5
+Wheel misalignment or incorrect tire pressure,Steering,Tyre & Alignment Service,No_Code,Low,Routine Maintenance - No Urgency,Check tyre pressure and perform wheel alignment,0.5,0.7,1.0
+Wheel misalignment or uneven tire pressure,Steering,Tyre & Alignment Service,No_Code,Low,Routine Maintenance - No Urgency,Inspect tyre pressure across all wheels and realign,0.5,0.8,1.0
+Worn CV joint or driveshaft issue,Suspension,CV Joint / Driveshaft,No_Code,High,Drive with Caution - Service Soon,Inspect CV joint boot and driveshaft; replace if damaged,2.0,3.5,5.0
+Worn brake pads,Brakes,Brake Pads,No_Code,Medium,Schedule Service Within a Few Days,Replace worn brake pads,1.0,1.5,2.0
+Worn clutch plate or faulty transmission sensor,Transmission,Clutch Plate / Transmission Sensor,P0700,High,Drive with Caution - Service Soon,Inspect clutch plate wear and transmission sensor; replace as needed,4.0,7.25,10.0
+Worn engine bearings or low oil pressure,Engine,Engine Bearings / Oil Pump,P0521,Critical,Do Not Drive - Immediate Attention,Check oil pressure immediately; inspect/replace worn bearings,10.0,17.6,23.9
+Worn engine mounts,Engine,Engine Mount,No_Code,Medium,Schedule Service Within a Few Days,Inspect and replace worn or cracked engine mounts,2.0,3.0,4.0
+Worn shock absorbers or bushings,Suspension,Shock Absorber / Bushings,No_Code,Medium,Schedule Service Within a Few Days,Inspect and replace worn shock absorbers or suspension bushings,2.0,3.0,4.0
+Worn wheel bearing or unbalanced tire,Suspension,Wheel Bearing,No_Code,Medium,Schedule Service Within a Few Days,Inspect wheel bearing play; balance tyres or replace bearing,1.0,1.9,3.0
+Worn-out brake pads/rotor damage,Brakes,Brake Pads / Rotor,No_Code,High,Drive with Caution - Service Soon,Replace brake pads and resurface or replace damaged rotors,1.0,2.0,3.0
+Worn-out shock absorbers/struts,Suspension,Struts,No_Code,Medium,Schedule Service Within a Few Days,Replace worn struts on affected axle,2.0,3.1,4.0
